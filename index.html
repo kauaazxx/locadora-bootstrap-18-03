@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<title>Locadora - Cadastro de Filmes</title>
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-4">
+
+    
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h1 class="h3">Cadastro de Filmes</h1>
+        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal">
+            + Novo Filme
+        </button>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Filtrar por gênero:</label>
+        <select class="form-select">
+            <option>Todos</option>
+            <option>Ação</option>
+            <option>Comédia</option>
+            <option>Terror</option>
+            <option>Drama</option>
+            <option>Romance</option>
+            <option>Ficção</option>
+        </select>
+    </div>
+
+    
+    <div class="table-responsive">
+        <table class="table table-striped table-hover table-bordered align-middle text-center">
+            <thead class="table-dark">
+                <tr>
+                    <th>Capa</th>
+                    <th>Título</th>
+                    <th>Produtora</th>
+                    <th>Gênero</th>
+                    <th>Classificação</th>
+                    <th>Ano</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td><img src="https://http2.mlstatic.com/D_NQ_NP_963004-MLB80539234342_112024-O.webp" width="150"></td>
+                    <td>Vingadores: Ultimato</td>
+                    <td>Marvel Studios</td>
+                    <td>Ação</td>
+                    <td>12</td>
+                    <td>2019</td>
+                </tr>
+
+                <tr>
+                    <td><img src="https://upload.wikimedia.org/wikipedia/pt/8/82/It_2017.jpg" width="150"></td>
+                    <td>It: A Coisa</td>
+                    <td>Warner Bros</td>
+                    <td>Terror</td>
+                    <td>16</td>
+                    <td>2017</td>
+                </tr>
+
+                <tr>
+                    <td><img src="https://m.media-amazon.com/images/I/811lT7khIrL._AC_UF894,1000_QL80_.jpg" width="150"></td>
+                    <td>Titanic</td>
+                    <td>Paramount Pictures</td>
+                    <td>Romance</td>
+                    <td>12</td>
+                    <td>1997</td>
+                </tr>
+
+                <tr>
+                    <td><img src="https://m.media-amazon.com/images/I/91kFYg4fX3L._AC_SY679_.jpg" width="150"></td>
+                    <td>Interestelar</td>
+                    <td>Warner Bros</td>
+                    <td>Ficção</td>
+                    <td>10</td>
+                    <td>2014</td>
+                </tr>
+
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+<div class="modal fade" id="modal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Novo Filme</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <input type="text" class="form-control mb-2" placeholder="URL da Imagem da Capa">
+        <input type="text" class="form-control mb-2" placeholder="Título do Filme">
+        <input type="text" class="form-control mb-2" placeholder="Produtora">
+        <input type="text" class="form-control mb-2" placeholder="Gênero">
+        <input type="number" class="form-control mb-2" placeholder="Classificação de idade">
+        <input type="number" class="form-control mb-2" placeholder="Ano de Lançamento">
+
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-success">Salvar</button>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
